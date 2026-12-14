@@ -22,4 +22,19 @@ Gradient Boosting fue el mejor algoritmo evaluado. La importancia por permutaci�
 ## Limitaciones
 Posible dependencia de la etiqueta respecto al IMC, ausencia de validación externa y procedencia de datos pendiente de verificación. El escenario solo IMC es exploratorio. No constituye diagnóstico clínico ni predicción de obesidad futura.
 
-Notebook y dependencias pendientes de incorporación.
+## Visualizaciones del análisis
+
+### Distribución del IMC por categoría
+![Distribución del IMC](images/imc-distribution.png)
+
+### Comparación de algoritmos — validación cruzada
+![Comparación de modelos](images/model-comparison.png)
+
+### Evaluación final — matrices de confusión
+![Matrices de confusión](images/confusion-matrices.png)
+
+### Importancia de variables por permutación
+![Importancia de variables](images/feature-importance.png)
+
+## Reproducción
+Instalar las dependencias con `pip install -r requirements.txt` y abrir el [notebook original](obesity_classification.ipynb). El archivo `obesity_dataset.csv` debe estar en el directorio de ejecución; su distribución queda pendiente de verificar la licencia.
