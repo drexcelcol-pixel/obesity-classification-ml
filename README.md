@@ -1,8 +1,14 @@
-# Obesity classification | Machine Learning
+# Clasificación de obesidad | Machine Learning
 
 **Dr. Excel & BI — Daniel Alfredo Rubio Pedraza**
 
 Proyecto académico de la Maestría en Analítica Aplicada, Universidad de La Sabana.
+
+[← Volver al portafolio Dr. Excel & BI](https://github.com/drexcelcol-pixel)
+
+**Python · Scikit-learn · Clasificación multiclase · Interpretabilidad**
+
+[Consultar notebook](obesity_classification.ipynb) · [Resultados y visualizaciones](#visualizaciones-del-análisis)
 
 ## Pregunta de investigación
 ¿Cuánto aporta el IMC a la clasificación del nivel de obesidad?
@@ -18,6 +24,9 @@ Proyecto académico de la Maestría en Analítica Aplicada, Universidad de La Sa
 | Solo IMC | 93.30% | 93.37% | 93.30% |
 
 Gradient Boosting fue el mejor algoritmo evaluado. La importancia por permutación del IMC fue 0.7911 en el escenario completo.
+
+## Conclusión
+El modelo completo reduce los errores de 28 a 9 frente al modelo que utiliza solo IMC. Sin antropometría, conserva un F1 macro de 82,78 %. La comparación muestra por qué conviene evaluar el aporte de las características y no solamente maximizar una métrica global.
 
 ## Limitaciones
 Posible dependencia de la etiqueta respecto al IMC, ausencia de validación externa y procedencia de datos pendiente de verificación. El escenario solo IMC es exploratorio. No constituye diagnóstico clínico ni predicción de obesidad futura.
